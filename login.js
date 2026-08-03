@@ -30,7 +30,7 @@ function handleLogin() {
 
   if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
     localStorage.setItem("isLoggedIn", "true");
-    alert("Login successful!");
+    window.location.href = "events.html"; // ← changed this line
   } else {
     errorMsg.textContent = "Incorrect username or password.";
     errorMsg.style.display = "block";

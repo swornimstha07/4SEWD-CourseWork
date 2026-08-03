@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events - Event Organize</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="top">
+    <div class="info">
+      <span>+977xxxxxxxxxx</span>
+      <span>xxx@gmail.com</span>
+    </div>
+    <div class="buttons">
+      <a href="event-add.html">ADD EVENT</a>
+    </div>
+  </div>
+
+  <nav>
+    <div class="logo">
+      <p>Event Organize</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="events.html">Events</a></li>
+      <li><a href="attendees.html">Attendees</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-content">
+
+    <div class="page-header">
+      <h2>All Events</h2>
+      <input type="text" id="search-input" placeholder="Search events by name..."/>
+    </div>
+
+    <table class="event-table">
+      <thead>
+        <tr>
+          <th>Event Name</th>
+          <th>Date</th>
+          <th>Location</th>
+          <th>Attendees</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="event-table-body">
+      </tbody>
+    </table>
+
+    <p>No events found.</p>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2024 EventOrganize. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
